@@ -1,0 +1,19 @@
+0, 10, CPU burst
+10, 20, CPU burst
+30, 1, switch to kernel mode
+31, 10, context saved
+41, 1, find vector 4 in memory position 0x0008
+42, 1, load address 0X0292 into the PC
+43, 100, call device driver
+143, 100, perform data transfer
+243, 100, validate operation and check errors
+343, 1, IRET
+344, 1, switch to kernel mode
+345, 10, context saved
+355, 1, find vector 4 in memory position 0x0008
+356, 1, load address 0X0292 into the PC
+357, 100, store device info to memory
+457, 100, verify completion and check for errors
+557, 100, finalize I/O completion
+657, 1, IRET
+658, 15, CPU burst

@@ -1,0 +1,5 @@
+CPU, 25
+CPU, 15
+SYSCALL, 3
+END_IO, 3
+CPU, 10

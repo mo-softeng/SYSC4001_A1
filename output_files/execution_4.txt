@@ -1,0 +1,613 @@
+0, 86, CPU burst
+86, 1, switch to kernel mode
+87, 10, context saved
+97, 1, find vector 9 in memory position 0x0012
+98, 1, load address 0X036C into the PC
+99, 333, call device driver
+432, 333, perform data transfer
+765, 334, validate operation and check errors
+1099, 1, IRET
+1100, 61, CPU burst
+1161, 1, switch to kernel mode
+1162, 10, context saved
+1172, 1, find vector 9 in memory position 0x0012
+1173, 1, load address 0X036C into the PC
+1174, 333, store device info to memory
+1507, 333, verify completion and check for errors
+1840, 334, finalize I/O completion
+2174, 1, IRET
+2175, 27, CPU burst
+2202, 1, switch to kernel mode
+2203, 10, context saved
+2213, 1, find vector 17 in memory position 0x0022
+2214, 1, load address 0X05B3 into the PC
+2215, 318, call device driver
+2533, 318, perform data transfer
+2851, 320, validate operation and check errors
+3171, 1, IRET
+3172, 19, CPU burst
+3191, 1, switch to kernel mode
+3192, 10, context saved
+3202, 1, find vector 17 in memory position 0x0022
+3203, 1, load address 0X05B3 into the PC
+3204, 318, store device info to memory
+3522, 318, verify completion and check for errors
+3840, 320, finalize I/O completion
+4160, 1, IRET
+4161, 92, CPU burst
+4253, 1, switch to kernel mode
+4254, 10, context saved
+4264, 1, find vector 8 in memory position 0x0010
+4265, 1, load address 0X06EF into the PC
+4266, 50, call device driver
+4316, 50, perform data transfer
+4366, 52, validate operation and check errors
+4418, 1, IRET
+4419, 36, CPU burst
+4455, 1, switch to kernel mode
+4456, 10, context saved
+4466, 1, find vector 8 in memory position 0x0010
+4467, 1, load address 0X06EF into the PC
+4468, 50, store device info to memory
+4518, 50, verify completion and check for errors
+4568, 52, finalize I/O completion
+4620, 1, IRET
+4621, 19, CPU burst
+4640, 1, switch to kernel mode
+4641, 10, context saved
+4651, 1, find vector 1 in memory position 0x0002
+4652, 1, load address 0X029C into the PC
+4653, 36, call device driver
+4689, 36, perform data transfer
+4725, 38, validate operation and check errors
+4763, 1, IRET
+4764, 33, CPU burst
+4797, 1, switch to kernel mode
+4798, 10, context saved
+4808, 1, find vector 1 in memory position 0x0002
+4809, 1, load address 0X029C into the PC
+4810, 36, store device info to memory
+4846, 36, verify completion and check for errors
+4882, 38, finalize I/O completion
+4920, 1, IRET
+4921, 90, CPU burst
+5011, 1, switch to kernel mode
+5012, 10, context saved
+5022, 1, find vector 20 in memory position 0x0028
+5023, 1, load address 0X07B7 into the PC
+5024, 217, call device driver
+5241, 217, perform data transfer
+5458, 218, validate operation and check errors
+5676, 1, IRET
+5677, 13, CPU burst
+5690, 1, switch to kernel mode
+5691, 10, context saved
+5701, 1, find vector 20 in memory position 0x0028
+5702, 1, load address 0X07B7 into the PC
+5703, 217, store device info to memory
+5920, 217, verify completion and check for errors
+6137, 218, finalize I/O completion
+6355, 1, IRET
+6356, 12, CPU burst
+6368, 1, switch to kernel mode
+6369, 10, context saved
+6379, 1, find vector 13 in memory position 0x001A
+6380, 1, load address 0X06C7 into the PC
+6381, 48, call device driver
+6429, 48, perform data transfer
+6477, 49, validate operation and check errors
+6526, 1, IRET
+6527, 23, CPU burst
+6550, 1, switch to kernel mode
+6551, 10, context saved
+6561, 1, find vector 13 in memory position 0x001A
+6562, 1, load address 0X06C7 into the PC
+6563, 48, store device info to memory
+6611, 48, verify completion and check for errors
+6659, 49, finalize I/O completion
+6708, 1, IRET
+6709, 51, CPU burst
+6760, 1, switch to kernel mode
+6761, 10, context saved
+6771, 1, find vector 10 in memory position 0x0014
+6772, 1, load address 0X07B0 into the PC
+6773, 52, call device driver
+6825, 52, perform data transfer
+6877, 52, validate operation and check errors
+6929, 1, IRET
+6930, 49, CPU burst
+6979, 1, switch to kernel mode
+6980, 10, context saved
+6990, 1, find vector 10 in memory position 0x0014
+6991, 1, load address 0X07B0 into the PC
+6992, 52, store device info to memory
+7044, 52, verify completion and check for errors
+7096, 52, finalize I/O completion
+7148, 1, IRET
+7149, 87, CPU burst
+7236, 1, switch to kernel mode
+7237, 10, context saved
+7247, 1, find vector 5 in memory position 0x000A
+7248, 1, load address 0X048B into the PC
+7249, 83, call device driver
+7332, 83, perform data transfer
+7415, 84, validate operation and check errors
+7499, 1, IRET
+7500, 55, CPU burst
+7555, 1, switch to kernel mode
+7556, 10, context saved
+7566, 1, find vector 5 in memory position 0x000A
+7567, 1, load address 0X048B into the PC
+7568, 83, store device info to memory
+7651, 83, verify completion and check for errors
+7734, 84, finalize I/O completion
+7818, 1, IRET
+7819, 17, CPU burst
+7836, 1, switch to kernel mode
+7837, 10, context saved
+7847, 1, find vector 3 in memory position 0x0006
+7848, 1, load address 0X042B into the PC
+7849, 50, call device driver
+7899, 50, perform data transfer
+7949, 50, validate operation and check errors
+7999, 1, IRET
+8000, 66, CPU burst
+8066, 1, switch to kernel mode
+8067, 10, context saved
+8077, 1, find vector 3 in memory position 0x0006
+8078, 1, load address 0X042B into the PC
+8079, 50, store device info to memory
+8129, 50, verify completion and check for errors
+8179, 50, finalize I/O completion
+8229, 1, IRET
+8230, 93, CPU burst
+8323, 1, switch to kernel mode
+8324, 10, context saved
+8334, 1, find vector 20 in memory position 0x0028
+8335, 1, load address 0X07B7 into the PC
+8336, 217, call device driver
+8553, 217, perform data transfer
+8770, 218, validate operation and check errors
+8988, 1, IRET
+8989, 12, CPU burst
+9001, 1, switch to kernel mode
+9002, 10, context saved
+9012, 1, find vector 20 in memory position 0x0028
+9013, 1, load address 0X07B7 into the PC
+9014, 217, store device info to memory
+9231, 217, verify completion and check for errors
+9448, 218, finalize I/O completion
+9666, 1, IRET
+9667, 88, CPU burst
+9755, 1, switch to kernel mode
+9756, 10, context saved
+9766, 1, find vector 14 in memory position 0x001C
+9767, 1, load address 0X0165 into the PC
+9768, 212, call device driver
+9980, 212, perform data transfer
+10192, 212, validate operation and check errors
+10404, 1, IRET
+10405, 79, CPU burst
+10484, 1, switch to kernel mode
+10485, 10, context saved
+10495, 1, find vector 14 in memory position 0x001C
+10496, 1, load address 0X0165 into the PC
+10497, 212, store device info to memory
+10709, 212, verify completion and check for errors
+10921, 212, finalize I/O completion
+11133, 1, IRET
+11134, 93, CPU burst
+11227, 1, switch to kernel mode
+11228, 10, context saved
+11238, 1, find vector 1 in memory position 0x0002
+11239, 1, load address 0X029C into the PC
+11240, 36, call device driver
+11276, 36, perform data transfer
+11312, 38, validate operation and check errors
+11350, 1, IRET
+11351, 94, CPU burst
+11445, 1, switch to kernel mode
+11446, 10, context saved
+11456, 1, find vector 1 in memory position 0x0002
+11457, 1, load address 0X029C into the PC
+11458, 36, store device info to memory
+11494, 36, verify completion and check for errors
+11530, 38, finalize I/O completion
+11568, 1, IRET
+11569, 68, CPU burst
+11637, 1, switch to kernel mode
+11638, 10, context saved
+11648, 1, find vector 3 in memory position 0x0006
+11649, 1, load address 0X042B into the PC
+11650, 50, call device driver
+11700, 50, perform data transfer
+11750, 50, validate operation and check errors
+11800, 1, IRET
+11801, 58, CPU burst
+11859, 1, switch to kernel mode
+11860, 10, context saved
+11870, 1, find vector 3 in memory position 0x0006
+11871, 1, load address 0X042B into the PC
+11872, 50, store device info to memory
+11922, 50, verify completion and check for errors
+11972, 50, finalize I/O completion
+12022, 1, IRET
+12023, 48, CPU burst
+12071, 1, switch to kernel mode
+12072, 10, context saved
+12082, 1, find vector 14 in memory position 0x001C
+12083, 1, load address 0X0165 into the PC
+12084, 212, call device driver
+12296, 212, perform data transfer
+12508, 212, validate operation and check errors
+12720, 1, IRET
+12721, 87, CPU burst
+12808, 1, switch to kernel mode
+12809, 10, context saved
+12819, 1, find vector 14 in memory position 0x001C
+12820, 1, load address 0X0165 into the PC
+12821, 212, store device info to memory
+13033, 212, verify completion and check for errors
+13245, 212, finalize I/O completion
+13457, 1, IRET
+13458, 72, CPU burst
+13530, 1, switch to kernel mode
+13531, 10, context saved
+13541, 1, find vector 8 in memory position 0x0010
+13542, 1, load address 0X06EF into the PC
+13543, 50, call device driver
+13593, 50, perform data transfer
+13643, 52, validate operation and check errors
+13695, 1, IRET
+13696, 82, CPU burst
+13778, 1, switch to kernel mode
+13779, 10, context saved
+13789, 1, find vector 8 in memory position 0x0010
+13790, 1, load address 0X06EF into the PC
+13791, 50, store device info to memory
+13841, 50, verify completion and check for errors
+13891, 52, finalize I/O completion
+13943, 1, IRET
+13944, 99, CPU burst
+14043, 1, switch to kernel mode
+14044, 10, context saved
+14054, 1, find vector 18 in memory position 0x0024
+14055, 1, load address 0X060A into the PC
+14056, 78, call device driver
+14134, 78, perform data transfer
+14212, 79, validate operation and check errors
+14291, 1, IRET
+14292, 65, CPU burst
+14357, 1, switch to kernel mode
+14358, 10, context saved
+14368, 1, find vector 18 in memory position 0x0024
+14369, 1, load address 0X060A into the PC
+14370, 78, store device info to memory
+14448, 78, verify completion and check for errors
+14526, 79, finalize I/O completion
+14605, 1, IRET
+14606, 24, CPU burst
+14630, 1, switch to kernel mode
+14631, 10, context saved
+14641, 1, find vector 12 in memory position 0x0018
+14642, 1, load address 0X03B9 into the PC
+14643, 174, call device driver
+14817, 174, perform data transfer
+14991, 175, validate operation and check errors
+15166, 1, IRET
+15167, 26, CPU burst
+15193, 1, switch to kernel mode
+15194, 10, context saved
+15204, 1, find vector 12 in memory position 0x0018
+15205, 1, load address 0X03B9 into the PC
+15206, 174, store device info to memory
+15380, 174, verify completion and check for errors
+15554, 175, finalize I/O completion
+15729, 1, IRET
+15730, 54, CPU burst
+15784, 1, switch to kernel mode
+15785, 10, context saved
+15795, 1, find vector 11 in memory position 0x0016
+15796, 1, load address 0X01F8 into the PC
+15797, 188, call device driver
+15985, 188, perform data transfer
+16173, 188, validate operation and check errors
+16361, 1, IRET
+16362, 78, CPU burst
+16440, 1, switch to kernel mode
+16441, 10, context saved
+16451, 1, find vector 11 in memory position 0x0016
+16452, 1, load address 0X01F8 into the PC
+16453, 188, store device info to memory
+16641, 188, verify completion and check for errors
+16829, 188, finalize I/O completion
+17017, 1, IRET
+17018, 66, CPU burst
+17084, 1, switch to kernel mode
+17085, 10, context saved
+17095, 1, find vector 15 in memory position 0x001E
+17096, 1, load address 0X0584 into the PC
+17097, 152, call device driver
+17249, 152, perform data transfer
+17401, 152, validate operation and check errors
+17553, 1, IRET
+17554, 79, CPU burst
+17633, 1, switch to kernel mode
+17634, 10, context saved
+17644, 1, find vector 15 in memory position 0x001E
+17645, 1, load address 0X0584 into the PC
+17646, 152, store device info to memory
+17798, 152, verify completion and check for errors
+17950, 152, finalize I/O completion
+18102, 1, IRET
+18103, 82, CPU burst
+18185, 1, switch to kernel mode
+18186, 10, context saved
+18196, 1, find vector 4 in memory position 0x0008
+18197, 1, load address 0X0292 into the PC
+18198, 100, call device driver
+18298, 100, perform data transfer
+18398, 100, validate operation and check errors
+18498, 1, IRET
+18499, 88, CPU burst
+18587, 1, switch to kernel mode
+18588, 10, context saved
+18598, 1, find vector 4 in memory position 0x0008
+18599, 1, load address 0X0292 into the PC
+18600, 100, store device info to memory
+18700, 100, verify completion and check for errors
+18800, 100, finalize I/O completion
+18900, 1, IRET
+18901, 16, CPU burst
+18917, 1, switch to kernel mode
+18918, 10, context saved
+18928, 1, find vector 8 in memory position 0x0010
+18929, 1, load address 0X06EF into the PC
+18930, 50, call device driver
+18980, 50, perform data transfer
+19030, 52, validate operation and check errors
+19082, 1, IRET
+19083, 26, CPU burst
+19109, 1, switch to kernel mode
+19110, 10, context saved
+19120, 1, find vector 8 in memory position 0x0010
+19121, 1, load address 0X06EF into the PC
+19122, 50, store device info to memory
+19172, 50, verify completion and check for errors
+19222, 52, finalize I/O completion
+19274, 1, IRET
+19275, 22, CPU burst
+19297, 1, switch to kernel mode
+19298, 10, context saved
+19308, 1, find vector 18 in memory position 0x0024
+19309, 1, load address 0X060A into the PC
+19310, 78, call device driver
+19388, 78, perform data transfer
+19466, 79, validate operation and check errors
+19545, 1, IRET
+19546, 95, CPU burst
+19641, 1, switch to kernel mode
+19642, 10, context saved
+19652, 1, find vector 18 in memory position 0x0024
+19653, 1, load address 0X060A into the PC
+19654, 78, store device info to memory
+19732, 78, verify completion and check for errors
+19810, 79, finalize I/O completion
+19889, 1, IRET
+19890, 63, CPU burst
+19953, 1, switch to kernel mode
+19954, 10, context saved
+19964, 1, find vector 18 in memory position 0x0024
+19965, 1, load address 0X060A into the PC
+19966, 78, call device driver
+20044, 78, perform data transfer
+20122, 79, validate operation and check errors
+20201, 1, IRET
+20202, 18, CPU burst
+20220, 1, switch to kernel mode
+20221, 10, context saved
+20231, 1, find vector 18 in memory position 0x0024
+20232, 1, load address 0X060A into the PC
+20233, 78, store device info to memory
+20311, 78, verify completion and check for errors
+20389, 79, finalize I/O completion
+20468, 1, IRET
+20469, 50, CPU burst
+20519, 1, switch to kernel mode
+20520, 10, context saved
+20530, 1, find vector 14 in memory position 0x001C
+20531, 1, load address 0X0165 into the PC
+20532, 212, call device driver
+20744, 212, perform data transfer
+20956, 212, validate operation and check errors
+21168, 1, IRET
+21169, 56, CPU burst
+21225, 1, switch to kernel mode
+21226, 10, context saved
+21236, 1, find vector 14 in memory position 0x001C
+21237, 1, load address 0X0165 into the PC
+21238, 212, store device info to memory
+21450, 212, verify completion and check for errors
+21662, 212, finalize I/O completion
+21874, 1, IRET
+21875, 83, CPU burst
+21958, 1, switch to kernel mode
+21959, 10, context saved
+21969, 1, find vector 16 in memory position 0x0020
+21970, 1, load address 0X02DF into the PC
+21971, 22, call device driver
+21993, 22, perform data transfer
+22015, 24, validate operation and check errors
+22039, 1, IRET
+22040, 23, CPU burst
+22063, 1, switch to kernel mode
+22064, 10, context saved
+22074, 1, find vector 16 in memory position 0x0020
+22075, 1, load address 0X02DF into the PC
+22076, 22, store device info to memory
+22098, 22, verify completion and check for errors
+22120, 24, finalize I/O completion
+22144, 1, IRET
+22145, 80, CPU burst
+22225, 1, switch to kernel mode
+22226, 10, context saved
+22236, 1, find vector 15 in memory position 0x001E
+22237, 1, load address 0X0584 into the PC
+22238, 152, call device driver
+22390, 152, perform data transfer
+22542, 152, validate operation and check errors
+22694, 1, IRET
+22695, 98, CPU burst
+22793, 1, switch to kernel mode
+22794, 10, context saved
+22804, 1, find vector 15 in memory position 0x001E
+22805, 1, load address 0X0584 into the PC
+22806, 152, store device info to memory
+22958, 152, verify completion and check for errors
+23110, 152, finalize I/O completion
+23262, 1, IRET
+23263, 77, CPU burst
+23340, 1, switch to kernel mode
+23341, 10, context saved
+23351, 1, find vector 14 in memory position 0x001C
+23352, 1, load address 0X0165 into the PC
+23353, 212, call device driver
+23565, 212, perform data transfer
+23777, 212, validate operation and check errors
+23989, 1, IRET
+23990, 11, CPU burst
+24001, 1, switch to kernel mode
+24002, 10, context saved
+24012, 1, find vector 14 in memory position 0x001C
+24013, 1, load address 0X0165 into the PC
+24014, 212, store device info to memory
+24226, 212, verify completion and check for errors
+24438, 212, finalize I/O completion
+24650, 1, IRET
+24651, 61, CPU burst
+24712, 1, switch to kernel mode
+24713, 10, context saved
+24723, 1, find vector 14 in memory position 0x001C
+24724, 1, load address 0X0165 into the PC
+24725, 212, call device driver
+24937, 212, perform data transfer
+25149, 212, validate operation and check errors
+25361, 1, IRET
+25362, 34, CPU burst
+25396, 1, switch to kernel mode
+25397, 10, context saved
+25407, 1, find vector 14 in memory position 0x001C
+25408, 1, load address 0X0165 into the PC
+25409, 212, store device info to memory
+25621, 212, verify completion and check for errors
+25833, 212, finalize I/O completion
+26045, 1, IRET
+26046, 32, CPU burst
+26078, 1, switch to kernel mode
+26079, 10, context saved
+26089, 1, find vector 7 in memory position 0x000E
+26090, 1, load address 0X00BD into the PC
+26091, 88, call device driver
+26179, 88, perform data transfer
+26267, 89, validate operation and check errors
+26356, 1, IRET
+26357, 69, CPU burst
+26426, 1, switch to kernel mode
+26427, 10, context saved
+26437, 1, find vector 7 in memory position 0x000E
+26438, 1, load address 0X00BD into the PC
+26439, 88, store device info to memory
+26527, 88, verify completion and check for errors
+26615, 89, finalize I/O completion
+26704, 1, IRET
+26705, 79, CPU burst
+26784, 1, switch to kernel mode
+26785, 10, context saved
+26795, 1, find vector 20 in memory position 0x0028
+26796, 1, load address 0X07B7 into the PC
+26797, 217, call device driver
+27014, 217, perform data transfer
+27231, 218, validate operation and check errors
+27449, 1, IRET
+27450, 41, CPU burst
+27491, 1, switch to kernel mode
+27492, 10, context saved
+27502, 1, find vector 20 in memory position 0x0028
+27503, 1, load address 0X07B7 into the PC
+27504, 217, store device info to memory
+27721, 217, verify completion and check for errors
+27938, 218, finalize I/O completion
+28156, 1, IRET
+28157, 63, CPU burst
+28220, 1, switch to kernel mode
+28221, 10, context saved
+28231, 1, find vector 7 in memory position 0x000E
+28232, 1, load address 0X00BD into the PC
+28233, 88, call device driver
+28321, 88, perform data transfer
+28409, 89, validate operation and check errors
+28498, 1, IRET
+28499, 27, CPU burst
+28526, 1, switch to kernel mode
+28527, 10, context saved
+28537, 1, find vector 7 in memory position 0x000E
+28538, 1, load address 0X00BD into the PC
+28539, 88, store device info to memory
+28627, 88, verify completion and check for errors
+28715, 89, finalize I/O completion
+28804, 1, IRET
+28805, 85, CPU burst
+28890, 1, switch to kernel mode
+28891, 10, context saved
+28901, 1, find vector 11 in memory position 0x0016
+28902, 1, load address 0X01F8 into the PC
+28903, 188, call device driver
+29091, 188, perform data transfer
+29279, 188, validate operation and check errors
+29467, 1, IRET
+29468, 68, CPU burst
+29536, 1, switch to kernel mode
+29537, 10, context saved
+29547, 1, find vector 11 in memory position 0x0016
+29548, 1, load address 0X01F8 into the PC
+29549, 188, store device info to memory
+29737, 188, verify completion and check for errors
+29925, 188, finalize I/O completion
+30113, 1, IRET
+30114, 23, CPU burst
+30137, 1, switch to kernel mode
+30138, 10, context saved
+30148, 1, find vector 14 in memory position 0x001C
+30149, 1, load address 0X0165 into the PC
+30150, 212, call device driver
+30362, 212, perform data transfer
+30574, 212, validate operation and check errors
+30786, 1, IRET
+30787, 22, CPU burst
+30809, 1, switch to kernel mode
+30810, 10, context saved
+30820, 1, find vector 14 in memory position 0x001C
+30821, 1, load address 0X0165 into the PC
+30822, 212, store device info to memory
+31034, 212, verify completion and check for errors
+31246, 212, finalize I/O completion
+31458, 1, IRET
+31459, 29, CPU burst
+31488, 1, switch to kernel mode
+31489, 10, context saved
+31499, 1, find vector 17 in memory position 0x0022
+31500, 1, load address 0X05B3 into the PC
+31501, 318, call device driver
+31819, 318, perform data transfer
+32137, 320, validate operation and check errors
+32457, 1, IRET
+32458, 99, CPU burst
+32557, 1, switch to kernel mode
+32558, 10, context saved
+32568, 1, find vector 17 in memory position 0x0022
+32569, 1, load address 0X05B3 into the PC
+32570, 318, store device info to memory
+32888, 318, verify completion and check for errors
+33206, 320, finalize I/O completion
+33526, 1, IRET
+33527, 46, CPU burst
